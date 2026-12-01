@@ -39,6 +39,10 @@ Design choices:
 - **Swappable AI layer.** All providers share one interface (`services/base.py`), and Gemini and Ollama share one base class. HTTP goes through a single injectable function, so tests use a fake and need no network or API key.
 - **Typed API.** Pydantic models validate every request. FastAPI turns them into interactive docs at `/docs`.
 
+## Run it in your browser (GitHub Codespaces)
+
+No setup needed: click **Code → Codespaces → Create codespace on main**. The first start installs everything (a few minutes), then StudyEase starts on its own and opens in a new tab. If no tab opens, use the **Ports** tab and open **StudyEase** (port 5173). It runs in demo mode unless you add a provider in `backend/.env`. Stop the codespace when you're done.
+
 ## Run it locally
 
 You need Python 3.10+ and Node 18+.
